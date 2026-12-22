@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:flutter/material.dart';
+import 'package:http/http.dart%20';
 
 class SignupLogin_API extends StatefulWidget {
   const SignupLogin_API({super.key});
@@ -14,7 +15,7 @@ class _SignupLogin_APIState extends State<SignupLogin_API> {
   TextEditingController passwordControler = TextEditingController();
   void login(String email, String password) async {
     try {
-      final response = await http.post(
+      final response = await post(
         Uri.parse(
           "https://68b0fbe23b8db1ae9c055318.mockapi.io/api/v1/register",
         ),
