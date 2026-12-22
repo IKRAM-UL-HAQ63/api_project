@@ -1,16 +1,44 @@
-# api_project
+# REST API Integration App
 
-A new Flutter project.
+A Flutter and Dart project focused on integrating REST APIs, fetching data from remote services, handling API responses, and displaying dynamic data in a mobile application.
+
+## Features
+
+- Fetch and display data from REST APIs using HTTP GET requests
+- Populate dropdowns and lists from API responses
+- Parse JSON responses with and without model classes
+- Send data to an API using HTTP POST requests (sign-up form example)
+- Select and upload an image from the device
+- Loading indicator while requests are in progress
+
+## Tech Stack
+
+- **Framework:** Flutter
+- **Language:** Dart
+- **Networking:** http
+- **Packages:** image_picker, modal_progress_hud_nsn, cupertino_icons
+
+## Project Structure
+
+```text
+lib/
+├── Get_API/    # GET request examples (dropdown, with/without models)
+├── Models/     # JSON model classes (Posts, Users, Products, Dropdown)
+├── Post_API/   # POST request examples (sign-up, image upload)
+└── main.dart   # App entry point
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/IKRAM-UL-HAQ63/api_project.git
+cd api_project
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Author
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**IKRAM UL HAQ** — Frontend Engineer at MUX-STUDIO
+- GitHub: https://github.com/IKRAM-UL-HAQ63
+- LinkedIn: https://www.linkedin.com/in/ikram-ul-haq3/
