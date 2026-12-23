@@ -28,6 +28,12 @@ lib/
 └── main.dart   # App entry point
 ```
 
+## Screenshots
+
+| Dropdown Selected | Dropdown Open | Dropdown Scrolled |
+| --- | --- | --- |
+| ![Dropdown Selected](screenshots/dropdown-selected.png) | ![Dropdown Open](screenshots/dropdown-open.png) | ![Dropdown Scrolled](screenshots/dropdown-scrolled.png) |
+
 ## Getting Started
 
 ```bash
@@ -40,5 +46,6 @@ flutter run
 ## Author
 
 **IKRAM UL HAQ** — Frontend Engineer at MUX-STUDIO
+
 - GitHub: https://github.com/IKRAM-UL-HAQ63
 - LinkedIn: https://www.linkedin.com/in/ikram-ul-haq3/
